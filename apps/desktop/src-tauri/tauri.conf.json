@@ -34,7 +34,7 @@
     "copyright": "Copyright (C) 2026 Sandun Prasanna",
     "license": "GPL-3.0-only",
     "category": "DeveloperTool",
-    "shortDescription": "Local development environment",
+    "shortDescription": "Free, open-source Laragon alternative",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

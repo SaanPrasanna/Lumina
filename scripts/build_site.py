@@ -365,9 +365,9 @@ FRAMEWORKS = [
 T = {
     'en': {
         'lang': 'en', 'dir': '', 'path': '', 'og': 'og-en.png',
-        'title': 'Lumina – free Laragon and XAMPP alternative for PHP',
-        'description': ('Lumina is a free, open-source local dev environment: PHP, Node.js and Python with MySQL, '
-                        'PostgreSQL, .test sites and trusted HTTPS, on Windows, macOS and Linux.'),
+        'title': 'Lumina – the free, open-source Laragon alternative',
+        'description': ('Lumina is a complete, free and open-source alternative to Laragon: PHP, Node.js and Python with '
+                        'MySQL, PostgreSQL, .test sites and trusted HTTPS, on Windows, macOS and Linux.'),
         'og_title': 'Lumina – local development, one click away',
         'og_alt': 'Lumina – local development, one click away. Free and open source for Windows, macOS and Linux, '
                   'with PHP, Node.js, Python, MySQL and PostgreSQL.',
@@ -431,7 +431,7 @@ T = {
             ('Do I need Docker or a virtual machine?', 'No. Lumina runs the real PHP, Node.js, web server and database programs directly on your computer, so it starts fast and uses little memory.'),
             ('Does it work for Node.js and Python projects?', 'Yes. A folder with Vite, Next.js, Nuxt, Astro, SvelteKit, Django, FastAPI or Flask is served by its own dev server at <code>https://folder.test</code>, with the Node.js or Python version the project asks for in <code>.nvmrc</code> or <code>.python-version</code>.'),
             ('Which PHP versions can I use?', 'PHP 7.4 to 8.5, side by side, and each site can use its own. On Windows, Quick Add installs them, with the three newest patch releases of every version line. On macOS and Linux they come from Homebrew: Quick Add shows the <code>brew install</code> command for each version line, and Lumina finds them on its own.'),
-            ('Is Lumina an alternative to Laragon, XAMPP or Herd?', 'Yes. Lumina covers what they do (PHP, a web server, databases, <code>.test</code> sites and HTTPS) for free, on Windows, macOS and Linux, and adds Node.js and Python dev servers. See the side-by-side <a href="compare/">comparisons</a>.'),
+            ('Is Lumina a free alternative to Laragon?', 'Yes. Lumina is a complete, free and open-source alternative to Laragon, and to XAMPP, Herd and MAMP too. It covers what they do (PHP, a web server, databases, <code>.test</code> sites and HTTPS) for free, on Windows, macOS and Linux, and adds Node.js and Python dev servers. See the side-by-side <a href="compare/">comparisons</a>.'),
             ('Can I use PostgreSQL and MySQL together?', 'Yes. PostgreSQL runs next to MySQL or MariaDB, each on its own port.'),
             ('Where are my projects and databases kept?', 'In one data folder you choose on first start (<code>C:\\Lumina</code> on Windows, <code>~/Lumina</code> elsewhere). Uninstalling keeps it unless you ask otherwise.'),
             ('Is it safe?', 'Services listen only on your own computer. Downloads are verified, updates are signed, and administrator rights are asked for only when they are needed.'),
@@ -448,7 +448,7 @@ T = {
         'lang': 'si', 'dir': '', 'path': 'si/', 'og': 'og-si.png',
         'title': 'Lumina – නොමිලේ සංවර්ධන පරිසරය, Laragon සහ XAMPP විකල්පයක්',
         'description': ('Lumina යනු වෙබ් සංවර්ධකයින් සඳහා නොමිලේ ලබා ගත හැකි විවෘත මූලාශ්‍ර දේශීය සංවර්ධන පරිසරයකි. '
-                        'Laragon, XAMPP, Herd සහ MAMP සඳහා විකල්පයකි.'),
+                        'Laragon සඳහා සම්පූර්ණ, නොමිලේ සහ විවෘත මූලාශ්‍ර විකල්පයකි; XAMPP, Herd සහ MAMP සඳහා ද විකල්පයකි.'),
         'og_title': 'Lumina – ඔබේ සංවර්ධන පරිසරය, එක ක්ලික් එකකින්',
         'og_alt': 'Lumina – ඔබේ සංවර්ධන පරිසරය, එක ක්ලික් එකකින්. Windows, macOS සහ Linux සඳහා නොමිලේ සහ විවෘත මූලාශ්‍ර; '
                   'PHP, Node.js, Python, MySQL සහ PostgreSQL සමඟ.',

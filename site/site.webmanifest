@@ -1,7 +1,7 @@
 {
   "name": "Lumina",
   "short_name": "Lumina",
-  "description": "Lumina is a free, open-source local dev environment: PHP, Node.js and Python with MySQL, PostgreSQL, .test sites and trusted HTTPS, on Windows, macOS and Linux.",
+  "description": "Lumina is a complete, free and open-source alternative to Laragon: PHP, Node.js and Python with MySQL, PostgreSQL, .test sites and trusted HTTPS, on Windows, macOS and Linux.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",

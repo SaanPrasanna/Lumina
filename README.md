@@ -4,7 +4,7 @@
 
 # Lumina
 
-**A fast, open-source local development environment for web developers, on Windows, macOS and Linux.**
+**A complete, free and open-source alternative to Laragon: a fast local development environment for web developers, on Windows, macOS and Linux.**
 
 **🌐 [lumina.hexdev.tech](https://lumina.hexdev.tech/)**
 
@@ -24,7 +24,8 @@
 
 ---
 
-Lumina runs a complete web stack on your computer: PHP, a web server and
+Lumina is a complete, free and open-source alternative to Laragon (and to
+XAMPP, Herd and MAMP). It runs a complete web stack on your computer: PHP, a web server and
 databases, each project at its own `https://<name>.test` address. Everything
 is managed from one small app and the system tray, with no Docker and no
 virtual machine. Every process Lumina starts stops with it, so nothing keeps
