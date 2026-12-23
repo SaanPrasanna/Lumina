@@ -390,7 +390,7 @@ fn homebrew_formula(id: &str) -> Option<&'static str> {
         "mysql" => "mysql",
         "mariadb" => "mariadb",
         "redis" => "redis",
-        "postgresql" => "postgresql@18",
+        "postgresql" => "postgresql@19",
         "mailpit" => "mailpit",
         id => return lumina_services::extra::definition(id).map(|d| d.homebrew),
     })
@@ -402,6 +402,7 @@ fn homebrew_formula(id: &str) -> Option<&'static str> {
 fn homebrew_older(id: &str) -> &'static [&'static str] {
     match id {
         "php" => &[
+            "php@8.5",
             "php@8.4",
             "php@8.3",
             "php@8.2",
@@ -418,10 +419,10 @@ fn homebrew_older(id: &str) -> &'static [&'static str] {
         ],
         "redis" => &["redis@8.2"],
         "postgresql" => &[
+            "postgresql@18",
             "postgresql@17",
             "postgresql@16",
             "postgresql@15",
-            "postgresql@14",
         ],
         _ => &[],
     }
@@ -459,9 +460,9 @@ mod tests {
                 install_command: "brew install shivammathur/php/php@7.4".into()
             })
         );
-        let pg = homebrew_formulas("postgresql@18", homebrew_older("postgresql"));
+        let pg = homebrew_formulas("postgresql@19", homebrew_older("postgresql"));
         let lines: Vec<_> = pg.iter().filter_map(|f| f.line.as_deref()).collect();
-        assert_eq!(lines, ["18", "17", "16", "15", "14"]);
+        assert_eq!(lines, ["19", "18", "17", "16", "15"]);
         assert_eq!(homebrew_formulas("nginx", homebrew_older("nginx")).len(), 1);
     }
 }
