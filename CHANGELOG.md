@@ -5,6 +5,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning: [S
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-23
+New version lines and fresh patch releases across Quick Add: PHP 8.6, PostgreSQL 19 and Python 3.15 join the list, and nearly every other server, runtime and tool is up to date.
+
+- **New version lines:** Quick Add offers PHP 8.6, PostgreSQL 19 and Python 3.15 next to the lines you already use. Xdebug has no build for PHP 8.6 yet, so keep a site you debug on PHP 8.5 or older for now.
+- **Newer releases:** PHP 8.5.14, 8.4.29, 8.3.38 and 8.2.37, nginx 1.31.11 and 1.30.9, Apache 2.4.72, MariaDB 12.3.4, 11.8.10, 11.4.14 and 10.11.20, PostgreSQL 18.7 to 14.25, Redis 8.12 (on Windows), Valkey 9.2, MongoDB 9.0.9, 8.0.40 and 7.0.50, Node.js 26.15.1, 24.24.0 and 22.24.0, Python 3.14.11 to 3.11.18, Bun 1.5, Deno 2.9.10, uv 0.14, pnpm 12.30.1, Composer 2.11, Mailpit 1.35, Meilisearch 1.60, SeaweedFS 4.59, Adminer 6.3, cloudflared 2026.12.2 and ngrok 3.39.17. Versions you have installed stay as they are.
+- **Labels:** Node.js 26 is marked LTS; PostgreSQL 14 and Python 3.10 are marked end of life.
+- **macOS and Linux:** The `brew install` commands cover PHP 8.5 and PostgreSQL 19 and 18. PostgreSQL 14 is no longer listed, because Homebrew stopped installing it.
+- **Fixes:** Older MySQL releases download straight from MySQL's archive, where they have moved.
+
 ## [0.5.0] - 2026-10-24
 Many more versions to choose from: PHP back to 7.4, older Node.js, Python and database lines, and the three newest patch releases of each, with a `brew install` command for every version line on macOS and Linux. The page at `http://localhost` is redesigned as a quick reference.
 
