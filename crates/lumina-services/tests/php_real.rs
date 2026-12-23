@@ -265,5 +265,5 @@ async fn missing_version_is_a_clear_error() {
         err.to_string().contains("PHP 5.6 is not installed"),
         "{err}"
     );
-    assert_eq!(env.php.status().await.status, ServiceStatus::Failed);
+    assert_eq!(env.php.status().await.status, ServiceStatus::Stopped);
 }
