@@ -64,7 +64,7 @@ GUIDES = [
     {
         'slug': 'php-versions-side-by-side-windows',
         'title': 'Install PHP 7.4 and 8.4 side by side on Windows',
-        'description': ('How to run several PHP versions on Windows at once, PHP 7.4 to 8.5, and give each project its '
+        'description': ('How to run several PHP versions on Windows at once, PHP 7.4 to 8.6, and give each project its '
                         'own version, without editing Apache or nginx configs.'),
         'h1': 'Run PHP 7.4 and PHP 8.4 side by side on Windows',
         'intro': ('An old shop that needs PHP 7.4 and a new Laravel app on PHP 8.4, on the same computer, at the '
@@ -87,7 +87,7 @@ GUIDES = [
 composer --version</code></pre>'''),
         ],
         'faq': [
-            ('Which PHP versions can I install?', 'PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4 and 8.5, each with its three newest patch releases. PHP 7.4 to 8.0 are end of life, so use them only for old projects.'),
+            ('Which PHP versions can I install?', 'PHP 7.4, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5 and 8.6, each with its three newest patch releases. PHP 7.4 to 8.1 are end of life, so use them only for old projects.'),
             ('Does Xdebug work with every version?', 'On Windows, Quick Add offers Xdebug for every PHP line from 7.4 to 8.5, and the PHP card switches it on in one click.'),
             ('And on macOS or Linux?', 'There PHP comes from Homebrew. Quick Add shows the <code>brew install</code> command for each version line (PHP 8.0 and 7.4 from the shivammathur/php tap), and Lumina finds them on its own.'),
         ],
@@ -239,14 +239,14 @@ FRAMEWORKS = [
     {
         'slug': 'php',
         'title': 'Local PHP dev environment for Windows, macOS and Linux',
-        'description': ('A free local PHP environment: PHP 7.4 to 8.5 side by side, nginx or Apache, MySQL, PostgreSQL, '
+        'description': ('A free local PHP environment: PHP 7.4 to 8.6 side by side, nginx or Apache, MySQL, PostgreSQL, '
                         'Redis and Xdebug, with .test sites and trusted HTTPS.'),
         'h1': 'Local PHP development, set up in minutes',
         'intro': ('Lumina runs real PHP, a web server and a database on your own computer, with no Docker and no '
                   'virtual machine. Every project gets its own address and the PHP version it needs.'),
         'sections': [
             ('What you get', '''<ul>
-<li>PHP 7.4 to 8.5 as FastCGI, side by side, one version per site if you like.</li>
+<li>PHP 7.4 to 8.6 as FastCGI, side by side, one version per site if you like.</li>
 <li>nginx or Apache, MySQL or MariaDB, PostgreSQL and Redis, started with one click.</li>
 <li><code>php</code> and <code>composer</code> in every terminal, following the active version.</li>
 <li>Xdebug in one switch, Mailpit for outgoing mail, phpMyAdmin and Adminer for databases.</li>
@@ -298,7 +298,7 @@ FRAMEWORKS = [
         'sections': [
             ('A new site in one click', '''<p><strong>QuickApp</strong> &rsaquo; WordPress downloads WordPress and creates its database, so the site is ready at <code>https://name.test</code>.</p>'''),
             ('What WordPress gets', '''<ul>
-<li>PHP 7.4 to 8.5 per site, so old and new sites run side by side.</li>
+<li>PHP 7.4 to 8.6 per site, so old and new sites run side by side.</li>
 <li>Apache (with <code>.htaccess</code> permalinks) or nginx, MySQL or MariaDB.</li>
 <li>Mail from <code>wp_mail()</code> lands in Mailpit, no SMTP plugin needed.</li>
 <li>phpMyAdmin and Adminer, database snapshots, and a public link to show a client.</li>
@@ -341,11 +341,11 @@ FRAMEWORKS = [
         'description': ('Install Python versions side by side and serve Django, FastAPI or Flask at their own '
                         'https://name.test address, with PostgreSQL and Redis next to them.'),
         'h1': 'Python projects at their own local domain',
-        'intro': ('Python 3.10 to 3.14, uv, and Django, FastAPI or Flask served at <code>https://name.test</code>, '
+        'intro': ('Python 3.10 to 3.15, uv, and Django, FastAPI or Flask served at <code>https://name.test</code>, '
                   'next to PostgreSQL, MySQL and Redis.'),
         'sections': [
             ('What you get', '''<ul>
-<li>Python 3.10 to 3.14 from Quick Add, with pip and venv; uv too.</li>
+<li>Python 3.10 to 3.15 from Quick Add, with pip and venv; uv too.</li>
 <li>The version from <code>.python-version</code> or <code>.tool-versions</code> per project.</li>
 <li>Django, FastAPI and Flask dev servers at <code>https://name.test</code>, with auto-reload.</li>
 <li>PostgreSQL, MySQL, Redis and Mailpit with one click.</li>
@@ -430,7 +430,7 @@ T = {
             ('Is Lumina free?', 'Yes. Lumina is open source under the GNU General Public License v3.0. There is no paid edition.'),
             ('Do I need Docker or a virtual machine?', 'No. Lumina runs the real PHP, Node.js, web server and database programs directly on your computer, so it starts fast and uses little memory.'),
             ('Does it work for Node.js and Python projects?', 'Yes. A folder with Vite, Next.js, Nuxt, Astro, SvelteKit, Django, FastAPI or Flask is served by its own dev server at <code>https://folder.test</code>, with the Node.js or Python version the project asks for in <code>.nvmrc</code> or <code>.python-version</code>.'),
-            ('Which PHP versions can I use?', 'PHP 7.4 to 8.5, side by side, and each site can use its own. On Windows, Quick Add installs them, with the three newest patch releases of every version line. On macOS and Linux they come from Homebrew: Quick Add shows the <code>brew install</code> command for each version line, and Lumina finds them on its own.'),
+            ('Which PHP versions can I use?', 'PHP 7.4 to 8.6, side by side, and each site can use its own. On Windows, Quick Add installs them, with the three newest patch releases of every version line. On macOS and Linux they come from Homebrew: Quick Add shows the <code>brew install</code> command for each version line, and Lumina finds them on its own.'),
             ('Is Lumina a free alternative to Laragon?', 'Yes. Lumina is a complete, free and open-source alternative to Laragon, and to XAMPP, Herd and MAMP too. It covers what they do (PHP, a web server, databases, <code>.test</code> sites and HTTPS) for free, on Windows, macOS and Linux, and adds Node.js and Python dev servers. See the side-by-side <a href="compare/">comparisons</a>.'),
             ('Can I use PostgreSQL and MySQL together?', 'Yes. PostgreSQL runs next to MySQL or MariaDB, each on its own port.'),
             ('Where are my projects and databases kept?', 'In one data folder you choose on first start (<code>C:\\Lumina</code> on Windows, <code>~/Lumina</code> elsewhere). Uninstalling keeps it unless you ask otherwise.'),
@@ -511,7 +511,7 @@ T = {
             ('Lumina නොමිලේද?', 'ඔව්. Lumina GNU General Public License v3.0 යටතේ විවෘත මූලාශ්‍ර වේ. ගෙවිය යුතු සංස්කරණයක් නැත.'),
             ('මට Docker හෝ අතථ්‍ය යන්ත්‍රයක් අවශ්‍යද?', 'නැත. Lumina සැබෑ PHP, Node.js, වෙබ් සේවාදායක සහ දත්ත සමුදා වැඩසටහන් ඔබේ පරිගණකයේම ධාවනය කරයි; එබැවින් එය ඉක්මනින් ආරම්භ වී අඩු මතකයක් භාවිත කරයි.'),
             ('Node.js සහ Python ව්‍යාපෘති සඳහා එය ක්‍රියා කරයිද?', 'ඔව්. Vite, Next.js, Nuxt, Astro, SvelteKit, Django, FastAPI හෝ Flask සහිත ෆෝල්ඩරයක් <code>https://folder.test</code> හි තමන්ගේම dev සේවාදායකයක් මගින් සේවා දෙනු ලැබේ; ව්‍යාපෘතිය <code>.nvmrc</code> හෝ <code>.python-version</code> හි ඉල්ලන Node.js හෝ Python සංස්කරණය සමඟ.'),
-            ('මට භාවිත කළ හැක්කේ කුමන PHP සංස්කරණද?', 'PHP 7.4 සිට 8.5 දක්වා, එකට; සෑම අඩවියකටම තමන්ගේම සංස්කරණයක් භාවිත කළ හැක. Windows මත ඉක්මන් එකතුව ඒවා ස්ථාපනය කරයි; සෑම සංස්කරණ පෙළකම නවතම patch නිකුතු තුන සමඟ. macOS සහ Linux මත ඒවා Homebrew මගින් ලැබේ: ඉක්මන් එකතුව සෑම සංස්කරණ පෙළකටම <code>brew install</code> විධානය පෙන්වයි, Lumina ඒවා තනිවම සොයා ගනී.'),
+            ('මට භාවිත කළ හැක්කේ කුමන PHP සංස්කරණද?', 'PHP 7.4 සිට 8.6 දක්වා, එකට; සෑම අඩවියකටම තමන්ගේම සංස්කරණයක් භාවිත කළ හැක. Windows මත ඉක්මන් එකතුව ඒවා ස්ථාපනය කරයි; සෑම සංස්කරණ පෙළකම නවතම patch නිකුතු තුන සමඟ. macOS සහ Linux මත ඒවා Homebrew මගින් ලැබේ: ඉක්මන් එකතුව සෑම සංස්කරණ පෙළකටම <code>brew install</code> විධානය පෙන්වයි, Lumina ඒවා තනිවම සොයා ගනී.'),
             ('Lumina යනු Laragon, XAMPP හෝ Herd සඳහා විකල්පයක්ද?', 'ඔව්. ඒවා කරන දේ (PHP, වෙබ් සේවාදායකයක්, දත්ත සමුදා, <code>.test</code> අඩවි සහ HTTPS) Lumina නොමිලේ, Windows, macOS සහ Linux මත කරයි; Node.js සහ Python dev සේවාදායක ද එක් කරයි. <a href="../compare/" hreflang="en">සංසන්දන</a> බලන්න (ඉංග්‍රීසියෙන්).'),
             ('PostgreSQL සහ MySQL එකට භාවිත කළ හැකිද?', 'ඔව්. PostgreSQL, MySQL හෝ MariaDB සමඟම තමන්ගේම පෝට් එකක ධාවනය වේ.'),
             ('මගේ ව්‍යාපෘති සහ දත්ත සමුදා තබා ඇත්තේ කොහේද?', 'පළමු ආරම්භයේදී ඔබ තෝරන එක් දත්ත ෆෝල්ඩරයක (Windows මත <code>C:\\Lumina</code>, අනෙක් පද්ධතිවල <code>~/Lumina</code>). ඔබ වෙනත් ලෙස නොඉල්ලන්නේ නම් අස්ථාපනය කිරීමේදී එය තබා ගැනේ.'),
@@ -1143,7 +1143,7 @@ LUMINA = {
     'windows': '+Windows 10 and 11 (x64, ARM64)',
     'macos': '+macOS 11 or later',
     'linux': '+AppImage, .deb, .rpm',
-    'php': '+PHP 7.4 to 8.5 side by side, one per site',
+    'php': '+PHP 7.4 to 8.6 side by side, one per site',
     'web': '+nginx or Apache',
     'db': '+MySQL, MariaDB, PostgreSQL, MongoDB, Redis, Valkey',
     'sites': '+Every folder becomes folder.test',
@@ -1202,7 +1202,7 @@ COMPETITORS = [
     {
         'slug': 'xampp', 'name': 'XAMPP', 'site': 'https://www.apachefriends.org/',
         'title': 'Lumina vs XAMPP: a modern XAMPP alternative with HTTPS',
-        'description': ('Looking for an XAMPP alternative? Lumina is free and open source, with PHP 7.4 to 8.5 side by '
+        'description': ('Looking for an XAMPP alternative? Lumina is free and open source, with PHP 7.4 to 8.6 side by '
                         'side, nginx or Apache, .test sites and trusted HTTPS.'),
         'intro': ('XAMPP is where many developers started: Apache, MariaDB and PHP in one installer. It is free, '
                   'but every project lives at <code>localhost/folder</code>, there is one PHP version per install '
@@ -1227,7 +1227,7 @@ COMPETITORS = [
         },
         'why': [
             ('A real address per project', 'Every folder becomes <code>https://folder.test</code>, with a padlock your browser trusts. No <code>httpd-vhosts.conf</code> to edit.'),
-            ('Any PHP version, per site', 'Keep an old project on PHP 7.4 and a new one on 8.5, side by side, without a second install.'),
+            ('Any PHP version, per site', 'Keep an old project on PHP 7.4 and a new one on 8.6, side by side, without a second install.'),
             ('More than Apache and MariaDB', 'nginx, MySQL, PostgreSQL, Redis, MongoDB and Mailpit, plus Node.js and Python, each a click away in Quick Add.'),
         ],
         'move': [
@@ -1288,7 +1288,7 @@ COMPETITORS = [
         'slug': 'mamp', 'name': 'MAMP', 'site': 'https://www.mamp.info/',
         'title': 'Lumina vs MAMP: a free, open-source MAMP PRO alternative',
         'description': ('Looking for a MAMP PRO alternative? Lumina is free and open source, with .test sites, trusted '
-                        'HTTPS and PHP 7.4 to 8.5 per site, on Windows, macOS and Linux.'),
+                        'HTTPS and PHP 7.4 to 8.6 per site, on Windows, macOS and Linux.'),
         'intro': ('MAMP brought Apache, MySQL and PHP to the Mac in one app. Named hosts, HTTPS and most extras '
                   'are part of MAMP PRO, which is paid. Lumina gives you those for free, on Windows, macOS and '
                   'Linux, and is open source.'),

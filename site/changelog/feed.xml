@@ -5,11 +5,28 @@
   <link rel="self" type="application/atom+xml" href="https://lumina.hexdev.tech/changelog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://lumina.hexdev.tech/changelog/"/>
   <id>https://lumina.hexdev.tech/changelog/</id>
-  <updated>2026-10-24T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Sandun Prasanna</name><uri>https://github.com/SaanPrasanna</uri></author>
   <icon>https://lumina.hexdev.tech/assets/icon-180.png</icon>
   <logo>https://lumina.hexdev.tech/assets/icon-512.png</logo>
   <rights>GNU GPL v3.0</rights>
+  <entry>
+    <title>Lumina 0.6.0</title>
+    <link rel="alternate" type="text/html" href="https://lumina.hexdev.tech/changelog/#v0.6.0"/>
+    <id>tag:lumina.hexdev.tech,2026-12-23:v0.6.0</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>New version lines and fresh patch releases across Quick Add: PHP 8.6, PostgreSQL 19 and Python 3.15 join the list, and nearly every other server, runtime and tool is up to date.</summary>
+    <content type="html">
+          &lt;p class=&quot;rel-intro&quot;&gt;New version lines and fresh patch releases across Quick Add: PHP 8.6, PostgreSQL 19 and Python 3.15 join the list, and nearly every other server, runtime and tool is up to date.&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;&lt;strong&gt;New version lines:&lt;/strong&gt; Quick Add offers PHP 8.6, PostgreSQL 19 and Python 3.15 next to the lines you already use. Xdebug has no build for PHP 8.6 yet, so keep a site you debug on PHP 8.5 or older for now.&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Newer releases:&lt;/strong&gt; PHP 8.5.14, 8.4.29, 8.3.38 and 8.2.37, nginx 1.31.11 and 1.30.9, Apache 2.4.72, MariaDB 12.3.4, 11.8.10, 11.4.14 and 10.11.20, PostgreSQL 18.7 to 14.25, Redis 8.12 (on Windows), Valkey 9.2, MongoDB 9.0.9, 8.0.40 and 7.0.50, Node.js 26.15.1, 24.24.0 and 22.24.0, Python 3.14.11 to 3.11.18, Bun 1.5, Deno 2.9.10, uv 0.14, pnpm 12.30.1, Composer 2.11, Mailpit 1.35, Meilisearch 1.60, SeaweedFS 4.59, Adminer 6.3, cloudflared 2026.12.2 and ngrok 3.39.17. Versions you have installed stay as they are.&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Labels:&lt;/strong&gt; Node.js 26 is marked LTS; PostgreSQL 14 and Python 3.10 are marked end of life.&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;macOS and Linux:&lt;/strong&gt; The &lt;code&gt;brew install&lt;/code&gt; commands cover PHP 8.5 and PostgreSQL 19 and 18. PostgreSQL 14 is no longer listed, because Homebrew stopped installing it.&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Fixes:&lt;/strong&gt; Older MySQL releases download straight from MySQL&#x27;s archive, where they have moved.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lumina 0.5.0</title>
     <link rel="alternate" type="text/html" href="https://lumina.hexdev.tech/changelog/#v0.5.0"/>

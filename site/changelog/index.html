@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://lumina.hexdev.tech/assets/og-en.png">
   <link rel="preload" href="../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://lumina.hexdev.tech/changelog/#webpage", "url": "https://lumina.hexdev.tech/changelog/", "name": "Changelog · Lumina", "description": "Every Lumina release and what changed in it: new features, improvements and fixes, newest first.", "inLanguage": "en", "isPartOf": {"@id": "https://lumina.hexdev.tech/#website"}, "about": {"@id": "https://lumina.hexdev.tech/#software"}, "breadcrumb": {"@id": "https://lumina.hexdev.tech/changelog/#breadcrumb"}, "dateModified": "2026-10-24"}, {"@type": "BreadcrumbList", "@id": "https://lumina.hexdev.tech/changelog/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumina", "item": "https://lumina.hexdev.tech/"}, {"@type": "ListItem", "position": 2, "name": "Changelog", "item": "https://lumina.hexdev.tech/changelog/"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://lumina.hexdev.tech/changelog/#webpage", "url": "https://lumina.hexdev.tech/changelog/", "name": "Changelog · Lumina", "description": "Every Lumina release and what changed in it: new features, improvements and fixes, newest first.", "inLanguage": "en", "isPartOf": {"@id": "https://lumina.hexdev.tech/#website"}, "about": {"@id": "https://lumina.hexdev.tech/#software"}, "breadcrumb": {"@id": "https://lumina.hexdev.tech/changelog/#breadcrumb"}, "dateModified": "2026-12-23"}, {"@type": "BreadcrumbList", "@id": "https://lumina.hexdev.tech/changelog/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumina", "item": "https://lumina.hexdev.tech/"}, {"@type": "ListItem", "position": 2, "name": "Changelog", "item": "https://lumina.hexdev.tech/changelog/"}]}]}</script>
 </head>
 <body class="lang-en">
   <a class="skip" href="#main">Skip to content</a>
@@ -55,7 +55,7 @@
       <h1>Changelog</h1>
       <p class="lead">Every Lumina release and what changed in it, newest first. Lumina updates itself; every version can also be downloaded from GitHub.</p>
       <div class="cta">
-        <a class="btn primary" href="../#download"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download Lumina 0.5.0</span></a>
+        <a class="btn primary" href="../#download"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download Lumina 0.6.0</span></a>
         <a class="btn" href="feed.xml"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.5" fill="currentColor"/></svg><span>Subscribe (Atom feed)</span></a>
       </div>
     </header>
@@ -63,6 +63,7 @@
       <nav class="cl-toc" aria-label="Releases">
         <p class="eyebrow">Releases</p>
         <ul>
+          <li><a href="#v0.6.0"><span>0.6.0</span><time datetime="2026-12-23">December 23, 2026</time></a></li>
           <li><a href="#v0.5.0"><span>0.5.0</span><time datetime="2026-10-24">October 24, 2026</time></a></li>
           <li><a href="#v0.4.0"><span>0.4.0</span><time datetime="2026-10-18">October 18, 2026</time></a></li>
           <li><a href="#v0.3.0"><span>0.3.0</span><time datetime="2026-10-15">October 15, 2026</time></a></li>
@@ -71,9 +72,24 @@
         </ul>
       </nav>
       <div class="cl-list">
+        <article id="v0.6.0" class="card release" aria-labelledby="v0.6.0-title">
+          <header class="rel-head">
+            <h2 id="v0.6.0-title"><a href="#v0.6.0">Lumina 0.6.0</a></h2><span class="rel-badge">Latest</span>
+            <time datetime="2026-12-23">December 23, 2026</time>
+          </header>
+          <p class="rel-intro">New version lines and fresh patch releases across Quick Add: PHP 8.6, PostgreSQL 19 and Python 3.15 join the list, and nearly every other server, runtime and tool is up to date.</p>
+          <ul class="rel-items">
+            <li><strong>New version lines:</strong> Quick Add offers PHP 8.6, PostgreSQL 19 and Python 3.15 next to the lines you already use. Xdebug has no build for PHP 8.6 yet, so keep a site you debug on PHP 8.5 or older for now.</li>
+            <li><strong>Newer releases:</strong> PHP 8.5.14, 8.4.29, 8.3.38 and 8.2.37, nginx 1.31.11 and 1.30.9, Apache 2.4.72, MariaDB 12.3.4, 11.8.10, 11.4.14 and 10.11.20, PostgreSQL 18.7 to 14.25, Redis 8.12 (on Windows), Valkey 9.2, MongoDB 9.0.9, 8.0.40 and 7.0.50, Node.js 26.15.1, 24.24.0 and 22.24.0, Python 3.14.11 to 3.11.18, Bun 1.5, Deno 2.9.10, uv 0.14, pnpm 12.30.1, Composer 2.11, Mailpit 1.35, Meilisearch 1.60, SeaweedFS 4.59, Adminer 6.3, cloudflared 2026.12.2 and ngrok 3.39.17. Versions you have installed stay as they are.</li>
+            <li><strong>Labels:</strong> Node.js 26 is marked LTS; PostgreSQL 14 and Python 3.10 are marked end of life.</li>
+            <li><strong>macOS and Linux:</strong> The <code>brew install</code> commands cover PHP 8.5 and PostgreSQL 19 and 18. PostgreSQL 14 is no longer listed, because Homebrew stopped installing it.</li>
+            <li><strong>Fixes:</strong> Older MySQL releases download straight from MySQL's archive, where they have moved.</li>
+          </ul>
+          <p class="rel-links"><a href="https://github.com/SaanPrasanna/Lumina/releases/tag/v0.6.0">Downloads and checksums for 0.6.0</a></p>
+        </article>
         <article id="v0.5.0" class="card release" aria-labelledby="v0.5.0-title">
           <header class="rel-head">
-            <h2 id="v0.5.0-title"><a href="#v0.5.0">Lumina 0.5.0</a></h2><span class="rel-badge">Latest</span>
+            <h2 id="v0.5.0-title"><a href="#v0.5.0">Lumina 0.5.0</a></h2>
             <time datetime="2026-10-24">October 24, 2026</time>
           </header>
           <p class="rel-intro">Many more versions to choose from: PHP back to 7.4, older Node.js, Python and database lines, and the three newest patch releases of each, with a <code>brew install</code> command for every version line on macOS and Linux. The page at <code>http://localhost</code> is redesigned as a quick reference.</p>
